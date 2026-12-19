@@ -29,7 +29,7 @@ Proje; gerçek zamanlı işletim sistemi (FreeRTOS) mimarisi üzerine kurulu olu
 
 Sistem, mekanik ve elektriksel farklılıklara sahip sürü birimlerini yazılımsal olarak senkronize edecek şekilde tasarlanmıştır.
 
-| Bileşen | Robot 1 | Robot 2 |
+| Bileşen | Robot 1 (TARGET_ROBOT 1) | Robot 2 (TARGET_ROBOT 2) |
 | :--- | :--- | :--- |
 | **Ana İşlemci** | ESP32-WROOM-32 (Dual Core) | ESP32-WROOM-32 (Dual Core) |
 | **Motor & Redüktör** | 75 RPM DC Dişli Motor | 40 RPM DC Dişli Motor |
