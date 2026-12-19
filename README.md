@@ -1,11 +1,13 @@
-# Turna — IoT ve ESP-NOW Tabanlı Otonom Sürü Robot Sistemi
+# Torun - IoT ve ESP-NOW Tabanlı Otonom Sürü Robot Sistemi
 
 ![ESP32](https://img.shields.io/badge/MCU-ESP32-blue?style=for-the-badge&logo=espressif)
 ![FreeRTOS](https://img.shields.io/badge/RTOS-FreeRTOS-green?style=for-the-badge)
 ![Framework](https://img.shields.io/badge/Framework-PlatformIO%20%2F%20Arduino-orange?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-brightgreen?style=for-the-badge)
 
-**Turna**, merkezî bir sunucuya ihtiyaç duymadan, robotlar arası doğrudan kablosuz haberleşme (ESP-NOW) ve sensör füzyonu kullanarak koordineli hareket eden, modüler ve otonom bir sürü (swarm) robotik platformudur. 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Umut%20Sanc%C4%B1-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/umut-sanc%C4%B1-990820363)
+
+**Torun**, merkezî bir sunucuya ihtiyaç duymadan, robotlar arası doğrudan kablosuz haberleşme (ESP-NOW) ve sensör füzyonu kullanarak koordineli hareket eden, modüler ve otonom bir sürü (swarm) robotik platformudur. 
 
 Proje; gerçek zamanlı işletim sistemi (FreeRTOS) mimarisi üzerine kurulu olup yüksek hassasiyetli odometri, pusula ve IMU entegrasyonu ile sahadaki $X, Y$ koordinatlarını ve açısal yönelimlerini ($Yaw$) milimetrik olarak takip eder.
 
@@ -44,7 +46,7 @@ Sistem, mekanik ve elektriksel farklılıklara sahip sürü birimlerini yazılı
 ## 📁 Proje Dizin Yapısı
 
 ```text
-Turna-Swarm-Robot/
+Torun-Swarm-Robot/
 ├── include/
 │   ├── Config.h             # Pin tanımları, PID parametreleri, motor limitleri
 │   └── EncoderConfig.h      # Redüktör, PPR ve TICKS_PER_REV sabitleri
