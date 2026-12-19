@@ -39,6 +39,8 @@ Sistem, mekanik ve elektriksel farklılıklara sahip sürü birimlerini yazılı
 
 ---
 
+<img width="4080" height="3060" alt="20260927_030104(1)" src="https://github.com/user-attachments/assets/acff5410-cd15-4498-9055-1c5dc95384b6" />
+
 ## 📁 Proje Dizin Yapısı
 
 ```text
